@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-19)
+## Unreleased (2026-12-11)
 
 <section class="features">
 
@@ -34,6 +34,12 @@
 
 <details>
 
+-   [`206ae07`](https://github.com/stdlib-js/stdlib/commit/206ae07508a6707fa2baa912d1b52a6665b59bde) - **docs:** update examples [(#17328)](https://github.com/stdlib-js/stdlib/pull/17328) _(by stdlib-bot)_
+-   [`a581875`](https://github.com/stdlib-js/stdlib/commit/a581875269bf3bfde333d7d2de5cd2f37d265603) - **docs:** use dedicated zero-dimensional tensor constructor in `fft/base/fftpack/ndarray/generic/sinqi` [(#17300)](https://github.com/stdlib-js/stdlib/pull/17300) _(by Philipp Burckhardt)_
+-   [`2f30ec2`](https://github.com/stdlib-js/stdlib/commit/2f30ec20e2cc24a93851c226489580c39fe1c4ad) - **docs:** use dedicated zero-dimensional tensor constructor in `fft/base/fftpack/ndarray/generic/cffti` [(#17232)](https://github.com/stdlib-js/stdlib/pull/17232) _(by Philipp Burckhardt)_
+-   [`2a40573`](https://github.com/stdlib-js/stdlib/commit/2a4057373e7e6440dd07421aa9e3c06b5a6e4704) - **docs:** use dedicated zero-dimensional tensor constructor in `fft/base/fftpack/ndarray/generic/cosqi` [(#17252)](https://github.com/stdlib-js/stdlib/pull/17252) _(by Philipp Burckhardt)_
+-   [`1d08119`](https://github.com/stdlib-js/stdlib/commit/1d08119d6da709723cc97bd1b55f74e51129a36b) - **docs:** use dedicated zero-dimensional tensor constructor in `fft/base/fftpack/ndarray/generic/rfftf` [(#17253)](https://github.com/stdlib-js/stdlib/pull/17253) _(by Philipp Burckhardt)_
+-   [`fad765a`](https://github.com/stdlib-js/stdlib/commit/fad765a38e13d0f10bbc122c974d60cce6d67289) - **docs:** use dedicated zero-dimensional tensor constructor in `fft/base/fftpack/ndarray/generic/rffti` [(#17272)](https://github.com/stdlib-js/stdlib/pull/17272) _(by Philipp Burckhardt)_
 -   [`5a64ba7`](https://github.com/stdlib-js/stdlib/commit/5a64ba797591937f32a349ce251853787c251b6e) - **docs:** update namespace table of contents [(#15554)](https://github.com/stdlib-js/stdlib/pull/15554) _(by stdlib-bot)_
 -   [`1161415`](https://github.com/stdlib-js/stdlib/commit/11614155786581571f7a05f3a444c5ee560e51ce) - **feat:** update `fft/base/fftpack/ndarray/generic` TypeScript declarations [(#15552)](https://github.com/stdlib-js/stdlib/pull/15552) _(by stdlib-bot)_
 -   [`61a90f6`](https://github.com/stdlib-js/stdlib/commit/61a90f65dd234c3877b1abfbf977273ac8d62a74) - **feat:** add `rfftf` to namespace _(by Athan Reines)_
